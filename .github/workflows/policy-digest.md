@@ -3,6 +3,7 @@ name: Policy digest
 description: Summarize policy changes merged in the previous calendar week.
 intent: Keep handbook readers informed about changes to store policies.
 on:
+  manual-approval: policy-review
   schedule:
     - cron: "23 9 * * 1"
   workflow_dispatch:
